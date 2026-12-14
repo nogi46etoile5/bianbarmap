@@ -133,6 +133,12 @@ const shopDetails = [
     description_en: "Coming soon! (I haven't visited yet, but planning to!).",
     description_ko: "아직 방문하지 않았으며, 현재 조사 중입니다. 방문하는 대로 업데이트하겠습니다."
 },
+{
+    name_jp: "PUZZLE098", name_en: "PUZZLE098", name_ko: "PUZZLE098",  series: "H系列", seriesMark: "H",type: "MIX", area: "西日本", xId: "instagramのみ", snsUrl: "https://www.instagram.com/puzzle__098", time: "20:00〜2:00", holiday: "不定休", address_jp: "沖縄県那覇市久茂地1-8-3 クイーンプラザ4F", address_en: "Queen Plaza 4F, 1-8-3 Kumoji, Naha-shi, Okinawa", address_ko: "오키나와현 나하시 구모지 1-8-3 퀸 플라자 4F", tags: [ "ダーツ", "カラオケ", "変わったリキュール有" ], icon: "instagram", note: "#", medium: "#",
+    description_jp: "未訪問、現在調査中訪問次第載せます。PUZZLEの系列店。オーナーの出身地・沖縄に初出店！正直、系列名も店名もなんて読めばいいのか分かりません。",
+    description_en: "Coming soon! (I haven't visited yet, but planning to!). A sister bar of PUZZLE, opening for the first time in the owner's hometown of Okinawa! Honestly, I'm not even sure how to pronounce the group's name or the bar's name.",
+    description_ko: "미방문, 현재 조사 중. 방문하는 대로 업데이트하겠습니다. PUZZLE의 계열점으로 오너의 출신지인 오키나와에 첫 오픈! 솔직히 계열명도 가게 이름도 어떻게 읽어야 할지 모르겠어요."
+},
   // B系列 - Lグループ (B(L))
 { 
     name_jp: "LITTLE MONKEY", name_en: "LITTLE MONKEY", name_ko: "리틀 몽키 (LITTLE MONKEY)", series: "B系列", seriesMark: "B(L)", type: "ビアン", area: "東京", xId: "@little_monkey80", snsUrl: "https://x.com/little_monkey80", time: "20:00〜5:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-14-7赤川ビル1階", address_en: "1F, Akagawa Bldg, 2-14-7 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 14-7 아카가와 빌딩 1층", tags: ["カラオケ", "喫煙可", "初心者向け", "盛り上がる", "イベント多い", "深夜営業","持ち込み食べ物可", "穏やか"], icon: "https://unavatar.io/twitter/little_monkey80", note: "https://note.com/412357siki/n/n1ebd3a93e1a6", medium: "#",lastCheck: "2026-04", checkLevel: "thorough",
@@ -240,6 +246,18 @@ const shopDetails = [
     description_jp: "百合の小道の曇りガラスのお店。自家製サングリアや洋風おつまみが豊富。間借り営業なども行っています。",
     description_en: "A bar with frosted glass windows on Yuri Alley. Offers homemade sangria and various Western-style snacks. They also host guest kitchen events.",
     description_ko: "백합의 오솔길에 있는 불투명 유리로 된 가게. 수제 샹그리아와 서양식 안주가 풍부합니다. 숍셰프(간판 빌리기) 영업 등도 진행하고 있습니다."
+},
+{
+    name_jp: "Polaris / ポラリス", name_en: "Polaris", name_ko: "폴라리스 (Polaris)", type: "ビアン", area: "東京", xId: "@polaris_2chome", snsUrl: "https://x.com/polaris_2chome", time: "17:00〜23:00", holiday: "月曜,火曜,水曜,木曜,金曜,土曜", address_jp: "東京都新宿区新宿2-15-8 あじゃら内", address_en: "Inside Ajara, 2-15-8 Shinjuku, Shinjuku-ku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2-15-8 아자라 내", tags: [ "間借り", "穏やか","フード有","不定期（SNS確認）" ], icon: "x", note: "#", medium: "#",
+    description_jp: "未訪問、現在調査中訪問次第載せます。",
+    description_en: "Coming soon! (I haven't visited yet, but planning to!).",
+    description_ko: "미방문, 현재 조사 중. 방문하는 대로 업데이트하겠습니다."
+},
+{ 
+    name_jp: "723", name_en: "723", name_ko: "723", type: "ビアン", area: "東京", xId: "@723723_____", snsUrl: "https://x.com/723723_____", time: "25:30〜6:00,25:30~8:00", holiday: "日曜,月曜,水曜,木曜", address_jp: "東京都新宿区新宿2丁目 15-8", address_en: "2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8", tags: ["間借り", "穏やか", "変わったリキュール有","深夜営業", "持ち込み食べ物可", "喫煙可"], icon: "https://unavatar.io/twitter/723723_____", note: "#", medium: "#",lastCheck: "2026-07",checkLevel: "thorough",
+    description_jp: "百合の小道の曇りガラスのお店。阿舎利さんの間借り営業のレズビアンバー",
+    description_en: "A lesbian bar with frosted glass windows, hidden along Yuri no Komichi (Lily Lane). Operating as a pop-up night by Ajari.",
+    description_ko: "백합의 오솔길에 있는 불투명 유리로 된 가게. 아자리(阿舎利) 씨가 숍셰프(간판 빌리기)로 영업하는 레즈비언 바."
 },
 { 
     name_jp: "SUPERMODEL", name_en: "SUPERMODEL", name_ko: "슈퍼모델 (SUPERMODEL)", type: "MIX", area: "東京", xId: "@supermodel0412", snsUrl: "https://x.com/supermodel0412", time: "20:00〜27:00,20:00~29:00", holiday: "火曜", address_jp: "東京都新宿区新宿2丁目-15-8中村建物ビル1階", address_en: "1F, Nakamura Bldg, 2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8 나카무라 건물 빌딩 1층", tags: ["カラオケ", "喫煙可", "変わったリキュール有","深夜営業", "盛り上がる"], icon: "https://unavatar.io/twitter/supermodel0412", note: "https://note.com/412357siki/n/n9e27506c5d26", medium: "#",lastCheck: "2026-03", checkLevel: "thorough",
@@ -355,12 +373,7 @@ const shopDetails = [
     description_en: "Sister venue of QUEEN Tokyo. A stylish, club-style sapphic bar with an energetic atmosphere.",
     description_ko: "QUEEN Tokyo의 자매점. 클럽 스타일의 활기차고 스타일리시한 분위기를 즐길 수 있는 새픽(Sapphic) 바입니다."
 },
-{ 
-    name_jp: "723", name_en: "723", name_ko: "723", type: "ビアン", area: "東京", xId: "@723723_____", snsUrl: "https://x.com/723723_____", time: "25:30〜6:00,25:30~8:00", holiday: "日曜,月曜,水曜,木曜", address_jp: "東京都新宿区新宿2丁目 15-8", address_en: "2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8", tags: ["間借り", "穏やか", "変わったリキュール有","深夜営業", "持ち込み食べ物可", "喫煙可"], icon: "https://unavatar.io/twitter/723723_____", note: "#", medium: "#",lastCheck: "2026-07",checkLevel: "thorough",
-    description_jp: "百合の小道の曇りガラスのお店。阿舎利さんの間借り営業のレズビアンバー",
-    description_en: "A lesbian bar with frosted glass windows, hidden along Yuri no Komichi (Lily Lane). Operating as a pop-up night by Ajari.",
-    description_ko: "백합의 오솔길에 있는 불투명 유리로 된 가게. 아자리(阿舎利) 씨가 숍셰프(간판 빌리기)로 영업하는 레즈비언 바."
-},
+
 { 
     name_jp: "bar空 urue", name_en: "bar urue", name_ko: "바 소라 urue (bar空 urue)", type: "ビアン", area: "東京", xId: "@urueaya", snsUrl: "https://x.com/urueaya", time: "19:00〜23:00", holiday: "水曜、木曜", address_jp: "東京都豊島区池袋2-61-15 1階", address_en: "1F, 2-61-15 Ikebukuro, Toshima-ku, Tokyo", address_ko: "도쿄도 도시마구 이케부쿠로 2-61-15 1층", tags: ["初心者向け", "穏やか", "フード有"], icon: "https://unavatar.io/twitter/urueaya", note: "#", medium: "#",lastCheck: "2025",checkLevel: "first",
     description_jp: "未訪問、現在調査中訪問次第載せます。料理をツイートしてる店。",
