@@ -230,7 +230,7 @@ const shopDetails = [
     description_ko: "빨간 문 위의 작은 창문이 마크인 바 테이블 바. 날마다 바뀌는 수제 오토시(기본 안주)가 일품. SNS를 확인하고 가보세요!"
 },
 { 
-    name_jp: "バーファイブ5", name_en: "Bar Five5", name_ko: "바 파이브5 (Bar Five5)", type: "ビアン", area: "東京", xId: "@BAR_Five5", snsUrl: "https://x.com/BAR_Five5", time: "18:00〜24:00", holiday: "月曜,火曜", address_jp: "東京都新宿区新宿2丁目-15-8-2F", address_en: "2F, 2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8-2F", tags: ["年齢層高め","穏やか",], icon: "https://unavatar.io/twitter/BAR_Five5", note: "#", medium: "#",lastCheck: "2026/06", checkLevel: "first",
+    name_jp: "バーファイブ5", name_en: "Bar Five5", name_ko: "바 파이브5 (Bar Five5)", type: "ビアン", area: "東京", xId: "@BAR_Five5", snsUrl: "https://x.com/BAR_Five5", time: "18:00〜24:00", holiday: "月曜,火曜", address_jp: "東京都新宿区新宿2丁目-15-8-2F", address_en: "2F, 2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8-2F", tags: ["年齢層高め","穏やか",], icon: "https://unavatar.io/twitter/BAR_Five5", note: "#", medium: "#",lastCheck: "2026/06", checkLevel: "thorough",
     description_jp: "通称「百合の小道」にある老舗。青い看板が目印で、2階の窓から通りを見下ろせる落ち着いた空間です。",
     description_en: "An established bar on 'Yuri Alley.' Look for the blue sign. A calm space on the 2nd floor where you can look out over the street.",
     description_ko: "통칭 '백합의 오솔길'에 있는 노포. 파란 간판이 마크이며, 2층 창문에서 거리를 내려다볼 수 있는 차분한 공간입니다."
@@ -260,7 +260,7 @@ const shopDetails = [
     description_ko: "큰 주차장 근처 빌딩 3층. 연령층이 높은 편이며, 조용히 술을 즐기고 싶을 때 최적의 노포입니다."
 },
 { 
-    name_jp: "バーSTELLA", name_en: "Bar STELLA", name_ko: "바 스텔라 (Bar STELLA)", type: "MIX", area: "東京", xId: "@bar_lunastella", snsUrl: "https://x.com/bar_lunastella", time: "20:00〜5:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-10-3ユニビル3階", address_en: "3F, Uni-Bldg, 2-10-3 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 10-3 유니 빌딩 3층", tags: ["イベント多い","深夜営業","カラオケ",], icon: "https://unavatar.io/twitter/bar_lunastella", note: "#", medium: "#",
+    name_jp: "バーSTELLA", name_en: "Bar STELLA", name_ko: "바 스텔라 (Bar STELLA)", type: "MIX", area: "東京", xId: "@bar_lunastella", snsUrl: "https://x.com/bar_lunastella", time: "20:00〜5:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-10-3ユニビル3階", address_en: "3F, Uni-Bldg, 2-10-3 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 10-3 유니 빌딩 3층", tags: ["イベント多い","深夜営業","カラオケ",], icon: "https://unavatar.io/twitter/bar_lunastella", note: "#", medium: "#",lastCheck: "2026",checkLevel: "first",
     description_jp: "お寺の近く、ビルの3階にあるお店。カラオケがありXで営業見るより行ってみた方が早いです。更新されてない。",
     description_en: "Near a temple, 3F. Karaoke available. X account is outdated—better to visit in person to check if open.",
     description_ko: "사찰 근처, 건물 3층. 가라오케 있음. X(트위터) Update가 안 되어 있어 직접 방문해 확인하는 편이 빠름."
@@ -284,13 +284,13 @@ const shopDetails = [
     description_ko: "백합의 오솔길에 있는 노포. 차분한 연령층이 많고, 계단을 올라간 곳에서 어른들의 사회 공부를 할 수 있는 장소입니다."
 },
 { 
-    name_jp: "MIMOSA", name_en: "MIMOSA", name_ko: "미모사 (MIMOSA)", type: "ビアン", area: "東京", xId: "@YuikaMimosa", snsUrl: "https://x.com/YuikaMimosa", time: "20:00〜23:00", holiday: "月曜,火曜", address_jp: "東京都新宿区新宿2丁目-18-10 1階", address_en: "1F, 2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10 1층", tags: ["年齢層高め","穏やか","変わったリキュール有",], icon: "https://unavatar.io/twitter/YuikaMimosa", note: "#", medium: "#",
+    name_jp: "MIMOSA", name_en: "MIMOSA", name_ko: "미모사 (MIMOSA)", type: "ビアン", area: "東京", xId: "@YuikaMimosa", snsUrl: "https://x.com/YuikaMimosa", time: "20:00〜23:00", holiday: "月曜,火曜", address_jp: "東京都新宿区新宿2丁目-18-10 1階", address_en: "1F, 2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10 1층", tags: ["年齢層高め","穏やか","変わったリキュール有",], icon: "https://unavatar.io/twitter/YuikaMimosa", note: "#", medium: "#",lastCheck: "2026",checkLevel: "first",
     description_jp: "密集地帯の路地裏にひっそりと佇むお店。静かにまったり飲みたい時、変わったリキュールを楽しりたい時に最適。",
     description_en: "A hidden gem tucked away in a quiet alley. Perfect for a calm night or exploring their selection of unique liqueurs.",
     description_ko: "밀집 지역의 골목길에 가만히 자리 잡은 가게. 조용하고 느긋하게 한잔하고 싶을 때, 이색적인 리큐르를 즐기고 싶을 때 최적입니다."
 },
 { 
-    name_jp: "HUNEY BUNNY", name_en: "HUNEY BUNNY", name_ko: "허니 바니 (HUNEY BUNNY)", type: "ビアン", area: "東京", xId: "@HUNEY_BUNNY8282", snsUrl: "https://x.com/HUNEY_BUNNY8282", time: "21:00〜4:00", holiday: "日曜,月曜", address_jp: "東京都新宿区新宿2丁目-12-11林ビルB1", address_en: "B1, Hayashi Bldg, 2-12-11 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 12-11 하야시 빌딩 B1", tags: ["カラオケ","深夜営業", "喫煙可", "穏やか", "年齢層高め", "フード有", "お通し有", "盛り上がる"], icon: "https://unavatar.io/twitter/HONEY_BUNNY8282", note: "#", medium: "#",lastCheck: "2025", checkLevel: "thorough",
+    name_jp: "HONEY BUNNY", name_en: "HONEY BUNNY", name_ko: "허니 바니 (HONEY BUNNY)", type: "ビアン", area: "東京", xId: "@HONEY_BUNNY8282", snsUrl: "https://x.com/HONEY_BUNNY8282", time: "21:00〜4:00", holiday: "日曜,月曜", address_jp: "東京都新宿区新宿2丁目-12-11林ビルB1", address_en: "B1, Hayashi Bldg, 2-12-11 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 12-11 하야시 빌딩 B1", tags: ["カラオケ","深夜営業", "喫煙可", "穏やか", "年齢層高め", "フード有", "お通し有", "盛り上がる"], icon: "https://unavatar.io/twitter/HONEY_BUNNY8282", note: "#", medium: "#",lastCheck: "2025", checkLevel: "thorough",
     description_jp: "GFビルの地下にある老舗。広いカウンターやボックス席があり、カラオケやWi-Fi、本格的なおつまみも充実しています。",
     description_en: "An established bar on B1F of the GF building. Features a large counter and booths, plus karaoke, Wi-Fi, and a solid food menu.",
     description_ko: "GF빌딩 지하에 있는 노포. 넓은 바 테이블과 부스석이 있으며 노래방, Wi-Fi, 본격적인 안주류도 충실히 준비되어 있습니다."
@@ -302,7 +302,7 @@ const shopDetails = [
     description_ko: "빌딩 2층(계단 이용 권장). 오토시(기본 안주)로 데킬라가 나오는 등, 레즈비언 바와는 또 다른 자극적인 세계를 맛볼 수 있는 가게입니다."
 },
 { 
-    name_jp: "YOTTA", name_en: "YOTTA", name_ko: "요타 (YOTTA)", type: "MIX", area: "東京", xId: "@YOTTA0701", snsUrl: "https://x.com/YOTTA0701", time: "20:00〜5:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-11-11近藤ビル201", address_en: "201, Kondo Bldg, 2-11-11 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 11-11 콘도 빌딩 201", tags: ["カラオケ","ボトルキープ有","盛り上がる","喫煙可",], icon: "https://unavatar.io/twitter/YOTTA0701", note: "#", medium: "#",
+    name_jp: "YOTTA", name_en: "YOTTA", name_ko: "요타 (YOTTA)", type: "MIX", area: "東京", xId: "@YOTTA0701", snsUrl: "https://x.com/YOTTA0701", time: "20:00〜5:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-11-11近藤ビル201", address_en: "201, Kondo Bldg, 2-11-11 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 11-11 콘도 빌딩 201", tags: ["カラオケ","ボトルキープ有","盛り上がる","喫煙可",], icon: "https://unavatar.io/twitter/YOTTA0701", note: "#", medium: "#",lastCheck: "2026",checkLevel: "first",
     description_jp: "少し隠れた場所にある、カラオケと喫煙OKなお店。1階奥の階段からどうぞ。SNSでのハッシュタグ使いも独特です。",
     description_en: "A slightly hidden spot with karaoke and smoking allowed. Use the stairs at the end of the 1st-floor hallway. They have a unique social media style.",
     description_ko: "약간 숨겨진 장소에 있는, 노래방과 흡연이 가능한 가게. 1층 안쪽 계단으로 올라가세요. SNS 해시태그 사용법도 독특합니다."
@@ -356,7 +356,7 @@ const shopDetails = [
     description_ko: "QUEEN Tokyo의 자매점. 클럽 스타일의 활기차고 스타일리시한 분위기를 즐길 수 있는 새픽(Sapphic) 바입니다."
 },
 { 
-    name_jp: "723", name_en: "723", name_ko: "723", type: "ビアン", area: "東京", xId: "@723723_____", snsUrl: "https://x.com/723723_____", time: "25:30〜6:00,25:30~8:00", holiday: "日曜,月曜,水曜,木曜", address_jp: "東京都新宿区新宿2丁目 15-8", address_en: "2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8", tags: ["間借り", "穏やか", "変わったリキュール有","深夜営業", "持ち込み食べ物可", "喫煙可"], icon: "https://unavatar.io/twitter/723723_____", note: "#", medium: "#",lastCheck: "2026-07",checkLevel: "first",
+    name_jp: "723", name_en: "723", name_ko: "723", type: "ビアン", area: "東京", xId: "@723723_____", snsUrl: "https://x.com/723723_____", time: "25:30〜6:00,25:30~8:00", holiday: "日曜,月曜,水曜,木曜", address_jp: "東京都新宿区新宿2丁目 15-8", address_en: "2-15-8 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 15-8", tags: ["間借り", "穏やか", "変わったリキュール有","深夜営業", "持ち込み食べ物可", "喫煙可"], icon: "https://unavatar.io/twitter/723723_____", note: "#", medium: "#",lastCheck: "2026-07",checkLevel: "thorough",
     description_jp: "百合の小道の曇りガラスのお店。阿舎利さんの間借り営業のレズビアンバー",
     description_en: "A lesbian bar with frosted glass windows, hidden along Yuri no Komichi (Lily Lane). Operating as a pop-up night by Ajari.",
     description_ko: "백합의 오솔길에 있는 불투명 유리로 된 가게. 아자리(阿舎利) 씨가 숍셰프(간판 빌리기)로 영업하는 레즈비언 바."
