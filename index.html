@@ -489,13 +489,31 @@
             const matchArea=!currentArea||shop.area===currentArea;
             const matchTag=!currentTag||(shop.tags||[]).includes(currentTag);
             let matchKeyword=true;
-            if(currentSearchKeyword){
-                const name=(shop.name_jp||'').toLowerCase();
-                const address=(shop.address_jp||'').toLowerCase();
-                const tags=(shop.tags||[]).join(" ").toLowerCase();
-                matchKeyword=name.includes(currentSearchKeyword)||address.includes(currentSearchKeyword)||tags.includes(currentSearchKeyword);
+    
+        if(currentSearchKeyword){
+                const normalizeText = (str) => (str || '')
+                    .normalize('NFKC')
+                    .toLowerCase()
+                    .replace(/[―−‐\-–—]/g, 'ー')
+                    .replace(/[\u30a1-\u30f6]/g, m => String.fromCharCode(m.charCodeAt(0) - 0x60));
+
+                const keyword = normalizeText(currentSearchKeyword);
+
+                const nameJp = normalizeText(shop.name_jp);
+                const nameEn = normalizeText(shop.name_en);
+                const nameKo = normalizeText(shop.name_ko);
+                const kana = normalizeText(shop.kana); // ← data.jsに足したカタカナ読み用
+                const address = normalizeText(shop.address_jp);
+                const tags = normalizeText((shop.tags || []).join(" "));
+                
+                matchKeyword = nameJp.includes(keyword) || 
+                               nameEn.includes(keyword) || 
+                               nameKo.includes(keyword) || 
+                               kana.includes(keyword) || 
+                               address.includes(keyword) || 
+                               tags.includes(keyword);
             }
-            return matchArea&&matchTag&&matchKeyword;
+            return matchArea && matchTag && matchKeyword;
         });
     
         filteredShops.forEach((shop,index)=>{

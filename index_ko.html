@@ -711,7 +711,6 @@
 
         displayShops();
     }
-
     function displayShops(){
         const container=document.getElementById('shop-container');
 
@@ -720,42 +719,35 @@
         container.innerHTML="";
 
         const filteredShops=shopDetails.filter(shop=>{
-
             const matchArea=!currentArea||shop.area===currentArea;
             const matchTag=!currentTag||(shop.tags||[]).includes(currentTag);
-
             let matchKeyword=true;
 
             if(currentSearchKeyword){
+                const normalizeText = (str) => (str || '')
+                    .normalize('NFKC')
+                    .toLowerCase()
+                    .replace(/[―−‐\-–—]/g, 'ー')
+                    .replace(/[\u30a1-\u30f6]/g, m => String.fromCharCode(m.charCodeAt(0) - 0x60));
 
-                const name=(
-                    shop.name_ko||
-                    shop.name_jp||
-                    shop.name_en||
-                    ''
-                ).toLowerCase();
+                const keyword = normalizeText(currentSearchKeyword);
 
-                const address=(
-                    shop.address_ko||
-                    shop.address_jp||
-                    shop.address_en||
-                    ''
-                ).toLowerCase();
-
-                const tags=(shop.tags||[])
-                    .join(" ")
-                    .toLowerCase();
-
-                matchKeyword=
-                    name.includes(currentSearchKeyword)||
-                    address.includes(currentSearchKeyword)||
-                    tags.includes(currentSearchKeyword);
+                const nameJp = normalizeText(shop.name_jp);
+                const nameEn = normalizeText(shop.name_en);
+                const nameKo = normalizeText(shop.name_ko);
+                const kana = normalizeText(shop.kana);
+                const address = normalizeText((shop.address_ko || '') + ' ' + (shop.address_jp || ''));
+                const tags = normalizeText((shop.tags || []).join(" "));
+                
+                matchKeyword = nameJp.includes(keyword) || 
+                               nameEn.includes(keyword) || 
+                               nameKo.includes(keyword) || 
+                               kana.includes(keyword) || 
+                               address.includes(keyword) || 
+                               tags.includes(keyword);
             }
-
-            return matchArea&&matchTag&&matchKeyword;
+            return matchArea && matchTag && matchKeyword;
         });
-
-        filteredShops.forEach((shop,index)=>{
 
             if(index>0&&index%5===0){
 
@@ -1120,124 +1112,84 @@
                     shop.icon.includes('.jpg')
                 )
             ){
-
                 finalIcon=`
                     <img src="${shop.icon}"
                          style="width:100px;height:100px;border-radius:12px;object-fit:cover;flex-shrink:0;"
                          onerror="this.src='https://via.placeholder.com/100?text=Shop'">
                 `;
-
             }else{
-
                 finalIcon=`
                     <div style="width:100px;height:100px;border-radius:12px;background:#333;display:flex;align-items:center;justify-content:center;color:white;font-size:32px;flex-shrink:0;">
                         🍸
                     </div>
                 `;
             }
-
             const dTags=
                 (shop.tags||[])
                 .map(t=>`<span>#${tagMap[t]||t}</span>`)
                 .join('');
-
             const showNote=
                 shop.note&&shop.note!=='#';
-
             card.innerHTML=`
                 <div style="padding:15px;">
-
                     <div style="display:flex;gap:15px;margin-bottom:12px;">
-
                         ${finalIcon}
-
                         <div style="flex:1;">
-
                             <div class="shop-name"
                                  style="font-size:1.1rem;font-weight:bold;margin-bottom:4px;">
-
                                 <a href="${shop.snsUrl}"
                                    target="_blank"
                                    style="color:white;text-decoration:none;">
-
                                     ${dName} 🔗
-
                                 </a>
-
                             </div>
-
                             <div style="font-size:0.75rem;color:#ccd6f6;">
-
                                 <a href="${googleMapUrl}"
                                    target="_blank"
                                    class="map-link"
                                    title="Google Maps에서 열기">
-
                                     📍 ${dAddress}
-
                                 </a>
-
                             </div>
-
                             <div style="font-size:0.7rem;color:#ccd6f6;margin-top:4px;">
                                 🕒 ${translateHoliday(shop.time||'---')}
                             </div>
-
                             <div style="font-size:0.7rem;color:#ccd6f6;">
                                 🗓️ 휴무일: ${dHoliday}
                             </div>
-
                             <div class="feature-tags" style="margin-top:8px;">
                                 ${dTags}
                             </div>
-
                         </div>
-
                     </div>
-
                     <div style="border-top:1px solid rgba(255,255,255,0.1);padding-top:10px;">
-
                         ${checkLabel}
-
                         <div style="font-size:0.8rem;color:#ccd6f6;line-height:1.6;text-align:justify;">
                             ${dDesc}
                         </div>
-
                     </div>
-
                     <div class="action-buttons">
-
-                        ${
-                            showNote
-                            ?`
+                        ${showNote ?`
                                 <a href="${shop.note}"
                                    class="btn btn-note"
                                    target="_blank">
                                     📝 가이드 기사 보기 (note)
                                 </a>
-                            `
-                            :`
-                                <span class="btn btn-disabled">
-                                    가이드 기사 준비 중
-                                </span>
-                            `
-                        }
-
-                    </div>
-
-                </div>
-            `;
-
-            container.appendChild(card);
+                            `    :`
+     <span class="btn btn-disabled">
+    가이드 기사 준비 중
+    </span>
+   `    }
+    </div>
+    </div>
+  `;
+    container.appendChild(card);
         });
     }
-
     window.addEventListener('DOMContentLoaded',()=>{
         if(typeof shopDetails!=='undefined'){
-            displayShops();
-        }
+            displayShops();   }
     });
-
 </script>
 
 </body>
