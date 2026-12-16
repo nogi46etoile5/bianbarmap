@@ -218,7 +218,7 @@ const shopDetails = [
     description_ko: "신치도리가이에 위치한 해변이 컨셉인 차분한 분위기의 가게. 맥주 서버 완비. 나뭇잎 간판이 마크입니다."
 },
 { 
-    name_jp: "ELLVIE", name_en: "ELLVIE", name_ko: "엘비 (ELLVIE)","エルビィー", type: "ビアン", area: "東京", xId: "@Ellevie_", snsUrl: "https://x.com/Ellevie_", time: "18:00〜24:00,18:00～4:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目18-10新千鳥街の中", address_en: "Shin-Chidorigai, 2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10 신치도리가이 내", tags: [ "初心者向け", "フード有", "変わったリキュール有", "穏やか", "ボトルキープ有","深夜営業", "年齢層高め"], icon: "https://unavatar.io/twitter/Ellevie_", note: "https://note.com/412357siki/n/n416d22497985?sub_rt=share_pb", medium: "#",lastCheck: "2026-01", checkLevel: "thorough",
+    name_jp: "ELLVIE", name_en: "ELLVIE", name_ko: "엘비 (ELLVIE)",kana:"エルビィー", type: "ビアン", area: "東京", xId: "@Ellevie_", snsUrl: "https://x.com/Ellevie_", time: "18:00〜24:00,18:00～4:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目18-10新千鳥街の中", address_en: "Shin-Chidorigai, 2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10 신치도리가이 내", tags: [ "初心者向け", "フード有", "変わったリキュール有", "穏やか", "ボトルキープ有","深夜営業", "年齢層高め"], icon: "https://unavatar.io/twitter/Ellevie_", note: "https://note.com/412357siki/n/n416d22497985?sub_rt=share_pb", medium: "#",lastCheck: "2026-01", checkLevel: "thorough",
     description_jp: "密集地帯にあるカウンターとテーブル席のお店。窓があり開放的で、食事メニューも充実しています。",
     description_en: "A bar with both counter and table seating in a densely packed area. It's airy with windows and offers an extensive food menu.",
     description_ko: "밀집 지역에 있는 바 테이블과 일반 테이블석이 있는 가게. 창문이 있어 개방적이며 식사 메뉴도 충실합니다."
@@ -350,25 +350,25 @@ const shopDetails = [
     description_ko: "신주쿠 2초메 중심부에 있는 빌딩 9층. 다트와 가라오케를 즐길 수 있으며, 소파 좌석에서 편안하게 아침まで 보낼 수 있는 MIX 바입니다."
 },
 { 
-    name_jp: "BELLUS", name_en: "BELLUS", name_ko: "벨루스 (BELLUS)", type: "MIX", area: "東京", xId: "@BELLUS2023", snsUrl: "https://x.com/BELLUS2023", time: "21:00〜27:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-18-10", address_en: "2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10", tags: ["カラオケ", "変わったリキュール有", "穏やか","深夜営業", "持ち込み食べ物可"], icon: "https://unavatar.io/twitter/BELLUS2023", note: "https://note.com/preview/n8853dc3b402e?prev_access_key=d58ce14161c199e722a1d6f22c5e6c50", medium: "#",lastCheck: "2026-01", checkLevel: "thorough",
+    name_jp: "BELLUS", name_en: "BELLUS", name_ko: "벨루스 (BELLUS)",kana:"ベルス", type: "MIX", area: "東京", xId: "@BELLUS2023", snsUrl: "https://x.com/BELLUS2023", time: "21:00〜27:00", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-18-10", address_en: "2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10", tags: ["カラオケ", "変わったリキュール有", "穏やか","深夜営業", "持ち込み食べ物可"], icon: "https://unavatar.io/twitter/BELLUS2023", note: "https://note.com/preview/n8853dc3b402e?prev_access_key=d58ce14161c199e722a1d6f22c5e6c50", medium: "#",lastCheck: "2026-01", checkLevel: "thorough",
     description_jp: "駐車場前の超コンパクトなお店。カウンター数席のみの密な空間で、まったりカラオケも楽しめます。",
     description_en: "A super-compact bar in front of the parking lot. A cozy space with just a few counter seats where you can enjoy karaoke.",
     description_ko: "주차장 앞의 초아담한 가게. 바 테이블 몇 자리뿐인 아늑한 공간에서 느긋하게 노래방도 즐기실 수 있습니다."
 },
 { 
-    name_jp: "香まり", name_en: "Kamari", name_ko: "카마리 (Kamari)", type: "MIX", area: "東京", xId: "@sexual_mix", snsUrl: "https://x.com/sexual_mix", time: "19:30〜", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-18-10新千鳥街1F", address_en: "1F, Shin-Chidorigai, 2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10 신치도리가이 1F", tags: ["喫煙可","深夜営業","年齢層高め","穏やか",], icon: "https://unavatar.io/twitter/sexual_mix", note: "#", medium: "#",
+    name_jp: "香まり", name_en: "Kamari", name_ko: "카마리 (Kamari)",kana:"カマリ", type: "MIX", area: "東京", xId: "@sexual_mix", snsUrl: "https://x.com/sexual_mix", time: "19:30〜", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-18-10新千鳥街1F", address_en: "1F, Shin-Chidorigai, 2-18-10 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 18-10 신치도리가이 1F", tags: ["喫煙可","深夜営業","年齢層高め","穏やか",], icon: "https://unavatar.io/twitter/sexual_mix", note: "#", medium: "#",
     description_jp: "新千鳥街1階にある、カウンターのみのMIXバー。年齢層は高めで、落ち着いて社会勉強ができる雰囲気です。",
     description_en: "A counter-only MIX bar on the 1st floor of Shin-Chidorigai. Attracts an older crowd; a great place for some quiet 'social education'.",
     description_ko: "신치도리가이 1층에 있는, 바 테이블만 있는 MIX 바. 연령층이 높은 편이며, 차분하게 사회 공부를 할 수 있는 분위기입니다."
 },
 { 
-    name_jp: "QUEEN TOKYO", name_en: "QUEEN TOKYO", name_ko: "퀸 도쿄 (QUEEN TOKYO)", type: "MIX", area: "東京", xId: "Instagramのみ", snsUrl: "https://www.instagram.com/queentokyobar", time: "18:00〜26:30", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-11-7-108", address_en: "108, 2-11-7 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 11-7-108", tags: ["喫煙可", "深夜営業","カラオケ", "盛り上がる","外国人多い","ノーチャージ","英語対応", "持ち込み食べ物可", "初心者多い"], icon: "instagram", note: "#", medium: "#",
+    name_jp: "QUEEN TOKYO", name_en: "QUEEN TOKYO", name_ko: "퀸 도쿄 (QUEEN TOKYO)",kana:"クィーン トウキョウ", type: "MIX", area: "東京", xId: "Instagramのみ", snsUrl: "https://www.instagram.com/queentokyobar", time: "18:00〜26:30", holiday: "不定休", address_jp: "東京都新宿区新宿2丁目-11-7-108", address_en: "108, 2-11-7 Shinjuku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2초메 11-7-108", tags: ["喫煙可", "深夜営業","カラオケ", "盛り上がる","外国人多い","ノーチャージ","英語対応", "持ち込み食べ物可", "初心者多い"], icon: "instagram", note: "#", medium: "#",
     description_jp: "KING系列の外国人向けバー。ノーチャージでカラオケもあり、グローバルな雰囲気が漂う週末を過ごせます。",
     description_en: "A KING-series bar designed for international guests. No cover charge and karaoke available—perfect for a global weekend vibe.",
     description_ko: "KING계열의 외국인 전용 바. 노 차지(입장료 없음)에 노래방도 있어 글로벌한 분위기가 감도는 주말을 보낼 수 있습니다."
 }, 
 { 
-    name_jp: "QUEENDOM TOKYO", name_en: "QUEENDOM TOKYO", name_ko: "퀸덤 도쿄 (QUEENDOM TOKYO)", type: "ビアン", area: "東京", xId: "", snsUrl: "https://www.instagram.com/queendomtokyo/", time: "日〜木 19:00〜翌3:00 / 金土 19:00〜翌5:00", holiday: "無休（Instagram参照）", address_jp: "東京都新宿区新宿2-11-10 パルビル新宿II 3F", address_en: "3F Pal Bldg. Shinjuku II, 2-11-10 Shinjuku, Shinjuku-ku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2-11-10 팔 빌딩 신주쿠 II 3F", tags: [ "イベント多い","外国人多い","深夜営業", "盛り上がる", "初心者多い", "英語対応" ], icon: "", note: "#", medium: "#",
+    name_jp: "QUEENDOM TOKYO", name_en: "QUEENDOM TOKYO", name_ko: "퀸덤 도쿄 (QUEENDOM TOKYO)",kana:"クィーンダム トウキョウ", type: "ビアン", area: "東京", xId: "", snsUrl: "https://www.instagram.com/queendomtokyo/", time: "日〜木 19:00〜翌3:00 / 金土 19:00〜翌5:00", holiday: "無休（Instagram参照）", address_jp: "東京都新宿区新宿2-11-10 パルビル新宿II 3F", address_en: "3F Pal Bldg. Shinjuku II, 2-11-10 Shinjuku, Shinjuku-ku, Tokyo", address_ko: "도쿄도 신주쿠구 신주쿠 2-11-10 팔 빌딩 신주쿠 II 3F", tags: [ "イベント多い","外国人多い","深夜営業", "盛り上がる", "初心者多い", "英語対応" ], icon: "", note: "#", medium: "#",
     description_jp: "QUEEN Tokyoの姉妹店。クラブ寄りの賑やかでスタイリッシュな雰囲気を楽しめるサファイックバーです。",
     description_en: "Sister venue of QUEEN Tokyo. A stylish, club-style sapphic bar with an energetic atmosphere.",
     description_ko: "QUEEN Tokyo의 자매점. 클럽 스타일의 활기차고 스타일리시한 분위기를 즐길 수 있는 새픽(Sapphic) 바입니다."
